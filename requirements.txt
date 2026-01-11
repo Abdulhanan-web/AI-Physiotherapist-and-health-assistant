@@ -1,0 +1,10 @@
+# Computer Vision and Pose Estimation
+mediapipe
+opencv-python
+
+# Deep Learning and Numerical Operations
+tensorflow
+numpy
+
+# Data Processing and Evaluation
+scikit-learn
